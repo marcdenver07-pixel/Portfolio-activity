@@ -59,7 +59,7 @@ h2 span {
 }
 
 .about-right ul { list-style: none; padding: 0; }
-.about-right ul ul { padding-left: 1.5rem; }   /* indent for Black Clover etc. */
+.about-right ul ul { padding-left: 1.5rem; }
 .about-right li { padding: .4rem 0; padding: .5rem 0; border-bottom: 1px dashed var(--line);}
 .about-right > ul > li { border-bottom: 1px dashed var(--line); }
 
@@ -74,3 +74,18 @@ h2 span {
   font-size: .9rem; transition: transform .15s;
 }
 .skills li:hover { background: var(--accent); color: var(--bg); transform: translateY(-4px) rotate(-3deg); }
+
+/* ===== Projects section ===== */
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; }
+.card {
+  position: relative; background: var(--card); border: 2px solid var(--line);
+  padding: 1.5rem; transition: all .2s;
+}
+.card::before {
+  content: ""; position: absolute; top: -2px; left: -2px; width: 28px; height: 28px;
+  border-top: 4px solid var(--accent); border-left: 4px solid var(--accent);
+}
+.card:hover { transform: translate(-4px, -4px); border-color: var(--accent); box-shadow: 8px 8px 0 var(--accent); }
+.card h3 { margin: .4rem 0 .6rem; font-size: 1.4rem; }
+.meta { color: var(--accent); font-size: .8rem; }
+.card.hide { display: none; }

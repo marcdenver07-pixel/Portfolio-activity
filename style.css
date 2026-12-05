@@ -58,13 +58,20 @@ h2 span {
   padding-left: 1.2rem;
 }
 
-.about-right ul { list-style: none; padding: 0; }
-.about-right ul ul { padding-left: 1.5rem; }
-.about-right li { padding: .4rem 0; padding: .5rem 0; border-bottom: 1px dashed var(--line);}
-.about-right > ul > li { border-bottom: 1px dashed var(--line); }
+.stats { display: grid; gap: .9rem; }
+.stat {
+  background: var(--card); border: 2px solid var(--line); padding: .9rem 1.1rem;
+  cursor: pointer; display: flex; justify-content: space-between; align-items: center;
+  transition: all .2s;
+}
+.stat:hover, .stat.on {
+  border-color: var(--accent); transform: translateX(8px); box-shadow: -6px 6px 0 var(--accent);
+}
+.stat small { opacity: .5; }
+.statinfo { font-family: var(--mono); color: var(--accent); margin-top: 1.2rem; min-height: 1.6rem; }
 
 .about-text { display: grid; grid-template-columns: 1.3fr 1fr; gap: 2rem; align-items: start; }
-.about-text > p { font-size: 1.15rem; border-left: 4px solid var(--accent); padding-left: 1.2rem; }
+.about-left > p { font-size: 1.15rem; border-left: 4px solid var(--accent); padding-left: 1.2rem; }
 
 /* ===== Skills section ===== */
 .skills-text { margin-bottom: 1.5rem; max-width: 65ch; border-left: 4px solid var(--accent); padding-left: 1.2rem; }

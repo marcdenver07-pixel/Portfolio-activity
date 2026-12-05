@@ -16,3 +16,8 @@ background-size: 48px 48px;
   color: var(--ink);
   line-height: 1.6;
 }
+a { color: var(--accent); }
+section, footer { max-width: 1000px; margin: 0 auto; padding: 4.5rem 1.5rem; }
+.nav {
+ font-family: var(--mono);
+}

@@ -18,7 +18,7 @@ background-size: 48px 48px;
 }
 a { color: var(--accent); }
 section, footer { max-width: 1000px; margin: 0 auto; padding: 4.5rem 1.5rem; }
-.nav {
+.nav, .btn{
  font-family: var(--mono);
 }
 
@@ -89,3 +89,9 @@ h2 span {
 .card h3 { margin: .4rem 0 .6rem; font-size: 1.4rem; }
 .meta { color: var(--accent); font-size: .8rem; }
 .card.hide { display: none; }
+
+/* ===== Contact section ===== */
+#contact { text-align: center; }
+#contact .contact-row { justify-content: center; }
+.contact-row { display: flex; flex-wrap: wrap; gap: 1.2rem; margin-top: 1.8rem; }
+footer { text-align: center; font-family: var(--mono); font-size: .8rem; opacity: .7; }

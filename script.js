@@ -22,3 +22,20 @@ const io = new IntersectionObserver(entries => {
   entries.forEach(e => { if (e.isIntersecting) e.target.classList.add("show"); });
 }, { threshold: 0.15 });
 document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+
+// ===== certificate popup viewer =====
+const box = document.getElementById("lightbox");
+const boxImg = document.getElementById("lightboxImg");
+
+document.querySelectorAll(".cert img").forEach(img => {
+  img.addEventListener("click", () => {
+    boxImg.src = img.src;
+    boxImg.alt = img.alt;
+    box.classList.add("open");
+  });
+});
+
+box.addEventListener("click", () => box.classList.remove("open"));
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape") box.classList.remove("open");
+});

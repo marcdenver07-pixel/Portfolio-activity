@@ -45,3 +45,18 @@ h1 em {
   font-style: normal; color: var(--bg); background: var(--accent);
   padding: 0 .3em; display: inline-block; transform: rotate(-2deg);
 }
+
+/* ===== About me section ===== */
+.about-left p {
+  font-size: 1.15rem;
+  border-left: 4px solid var(--accent);
+  padding-left: 1.2rem;
+}
+
+.about-right ul { list-style: none; padding: 0; }
+.about-right ul ul { padding-left: 1.5rem; }   /* indent for Black Clover etc. */
+.about-right li { padding: .4rem 0; padding: .5rem 0; border-bottom: 1px dashed var(--line);}
+.about-right > ul > li { border-bottom: 1px dashed var(--line); }
+
+.about-text { display: grid; grid-template-columns: 1.3fr 1fr; gap: 2rem; align-items: start; }
+.about-text > p { font-size: 1.15rem; border-left: 4px solid var(--accent); padding-left: 1.2rem; }

@@ -29,6 +29,11 @@ section, footer { max-width: 1000px; margin: 0 auto; padding: 4.5rem 1.5rem; }
   padding: 1rem 1.5rem; background: var(--bg);
   border-bottom: 2px solid var(--accent);
 }
+.logo { text-decoration: none; font-weight: bold; color: var(--ink); font-size: 1.2rem; }
+.logo span { color: var(--accent); }
+.nav nav { display: flex; gap: 1.4rem; align-items: center; }
+.nav nav a { text-decoration: none; color: var(--ink); }
+.nav nav a:hover { color: var(--accent); text-decoration: underline wavy; }
 
 /* ===== Hero section ===== */
 .hero {
@@ -40,4 +45,3 @@ h1 em {
   font-style: normal; color: var(--bg); background: var(--accent);
   padding: 0 .3em; display: inline-block; transform: rotate(-2deg);
 }
-
